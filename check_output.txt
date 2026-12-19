@@ -1,0 +1,31 @@
+No checking program for this problem. Author diagnostics only.
+
+$ python3 -I -B submission/abel.py
+
+degree 14 exact prefix orders [2, 3, 4, 5, 6, 7] and grazing: round-trip OK
+center -G(0) = 97870528667914417651/1500946352969991210000
+actual Taylor majorant / allowed bound: 0.0013027275749939449
+7 single-root and 7 missing-root controls detected
+boundary H: [-9.521160609134806324736025944893795e-5 +/- 2.60e-39]
+boundary H: [8.289995566721082907033353524346650e-5 +/- 6.12e-39]
+turn curvature bounds: [0.35456649309190398345046483098771156120 +/- 6.06e-39] [1.1600923776921750909097055691984451518 +/- 5.14e-38]
+scaled envelope derivative bounds: [0.13719161176501267486855237134645047868 +/- 4.20e-39] [0.4488719216077820926921704667560051414 +/- 5.09e-38]
+main sorted-error fraction at most [0.47123889803846898576939650749192543263 +/- 1.80e-39]
+
+$ python3 -I -B submission/mesh.py
+
+N = 1000000000000000 J = 1000000 200 certified brackets; all 100 classes
+sampled N*gap/L, min and max (rounded): 100.00000006411744 200.00000830818797
+N = 100000000000000000000 J = 100000000 200 certified brackets; all 100 classes
+sampled N*gap/L, min and max (rounded): 100.00000000000064 200.00000002666937
+
+$ python3 -I -B submission/ordering.py
+
+200 disjoint folded movements, 1700 common copies
+max cost 2 units versus 10 unfilled; 100 single-class omissions detected
+15 finite two-difference identities, all dropped-endpoint controls detected
+three symbolic signed polynomial identities: OK
+threshold: C = 1/100000 M = 3600000000 first N = 777600000000000000000000
+threshold: C = 127/321 M = 90993 first N = 2497583171105
+threshold: C = 6/5 M = 30000 first N = 155884572682
+threshold: C = 3 M = 30000 first N = 155884572682
